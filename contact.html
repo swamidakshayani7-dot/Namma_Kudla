@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Namma Kudla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header container">
+    <a class="logo" href="index.html">Namma Kudla</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guide.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-title">
+      <h1>Contact</h1>
+      <p class="muted">Questions or suggestions? Send a message and it will be saved locally (for this demo).</p>
+    </section>
+
+    <section class="contact-grid">
+      <form id="contactForm" class="contact-form">
+        <label>
+          Name
+          <input type="text" id="cname" required>
+        </label>
+        <label>
+          Email
+          <input type="email" id="cemail" required>
+        </label>
+        <label>
+          Message
+          <textarea id="cmessage" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+        <p id="status" class="muted"></p>
+      </form>
+
+      <aside class="contact-info">
+        <h4>Project</h4>
+        <p>Student project by <strong>Dakshayani L Swami</strong>.</p>
+        <p>Email: <a href="mailto:dakshayani@example.com">dakshayani@example.com</a></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div>Built by Dakshayani L Swami</div>
+    <div><small>© <span id="year6"></span> Namma Kudla</small></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
